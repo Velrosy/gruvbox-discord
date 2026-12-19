@@ -13,6 +13,16 @@
 
 - A clean **Gruvbox** theme for Discord with Dark and Light modes, built on Discord's colour variables with a moon home icon, subtle splash, soft hover motion, and an optional warm reading layer.
 
+## Install
+
+**Vencord or Vesktop**
+
+1. Download `Gruvbox.theme.css`.
+2. Open **Settings → Themes** and upload `Gruvbox.theme.css` (or place it in your themes folder).
+3. Enable it, and turn off other themes and the **ClientTheme** plugin.
+4. Pick **Dark** or **Light** in **Settings → Appearance** (*Sync with computer* follows your system theme).
+
+**BetterDiscord:** place `Gruvbox.theme.css` in your themes folder. It uses the standard metadata header, though it has not been tested on BetterDiscord yet.
 
 ## Havix Labs
 
