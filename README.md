@@ -18,4 +18,4 @@
 
 - Hover motion adapted from [midnight](https://github.com/refact0r/midnight-discord) by refact0r (MIT).
 - The moon icon is not original work by the author of this repository; see `LICENSE` for software terms.
-all the [contributors](https://github.com/velrosy/gruvbox-discord/graphs/contributors)!
+- all the [contributors](https://github.com/velrosy/gruvbox-discord/graphs/contributors)!
