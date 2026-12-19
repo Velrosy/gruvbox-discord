@@ -12,3 +12,10 @@ A clean **Gruvbox** theme for Discord with Dark and Light modes, built on Discor
     <img src="assets/gruvbox-light.png" alt="Gruvbox Light preview" width="800" />
   </figure>
 </p>
+
+
+
+## Credits
+
+- Hover motion adapted from [midnight](https://github.com/refact0r/midnight-discord) by refact0r (MIT).
+- The moon icon is not original work by the author of this repository; see `LICENSE` for software terms.
