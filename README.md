@@ -4,5 +4,5 @@ A clean **Gruvbox** theme for Discord with Dark and Light modes, built on Discor
 
 <p align="center">
   <img src="assets/gruvbox-dark.png" alt="Gruvbox Dark preview" width="800%" />
-  <img src="assets/gruvbox-light.png" alt="Gruvbox Light preview" width="49%" />
+  <img src="assets/gruvbox-light.png" alt="Gruvbox Light preview" width="800%" />
 </p>
