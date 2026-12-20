@@ -1,0 +1,28 @@
+/* Rules that do not depend on Discord's generated class names */
+
+/* Home button icon */
+[data-list-item-id="guildsnav___home"] > div { position: relative; }
+[data-list-item-id="guildsnav___home"] svg { visibility: hidden; }
+[data-list-item-id="guildsnav___home"] > div::after {
+    content: "";
+    position: absolute;
+    inset: 7%;
+    background: currentColor;
+    -webkit-mask: var(--gb-icon) center / contain no-repeat;
+    mask: var(--gb-icon) center / contain no-repeat;
+}
+
+/* Ignore the client theme gradient */
+.custom-theme-background {
+    --custom-theme-background: none !important;
+    --custom-theme-base-color: var(--gb-bg) !important;
+    --custom-theme-base-color-amount: 100% !important;
+    --custom-theme-text-color-amount: 0% !important;
+}
+.custom-theme-background body,
+.custom-theme-background #app-mount {
+    background-image: none !important;
+    background-color: var(--gb-bg2) !important;
+}
+
+[role="separator"] { border-color: var(--gb-line) !important; }
