@@ -1,0 +1,110 @@
+/* Discord variables. Stable across Discord updates. */
+.theme-dark:not(.custom-user-profile-theme),
+.theme-darker:not(.custom-user-profile-theme),
+.theme-midnight:not(.custom-user-profile-theme),
+.theme-light:not(.custom-user-profile-theme) {
+    /* Surfaces */
+    --background-base-lowest: var(--gb-bg2) !important;
+    --background-base-lower: var(--gb-bg) !important;
+    --background-base-low: var(--gb-bg) !important;
+    --background-surface-high: var(--gb-surface) !important;
+    --background-surface-higher: var(--gb-surface) !important;
+    --background-surface-highest: var(--gb-surface) !important;
+    --background-floating: var(--gb-surface) !important;
+    --bg-floating: var(--gb-surface) !important;
+    --bg-surface-overlay: var(--gb-surface) !important;
+    --bg-surface-raised: var(--gb-surface) !important;
+    --bg-overlay-1: var(--gb-bg2) !important;
+    --bg-overlay-2: var(--gb-surface) !important;
+    --bg-overlay-3: var(--gb-surface) !important;
+    --bg-overlay-4: var(--gb-surface) !important;
+    --bg-overlay-5: var(--gb-surface) !important;
+    --bg-overlay-6: var(--gb-surface) !important;
+    --app-frame-background: var(--gb-bg2) !important;
+    --modal-background: var(--gb-surface) !important;
+    --card-background-default: var(--gb-surface) !important;
+    --chat-background-default: var(--gb-surface) !important;
+    --chat-input-background-default: var(--gb-surface) !important;
+    --background-code: var(--gb-bg2) !important;
+    --input-background-default: var(--gb-bg2) !important;
+    --channeltextarea-background: var(--gb-bg2) !important;
+
+    /* Text and icons */
+    --text-default: var(--gb-fg) !important;
+    --text-strong: var(--gb-fg) !important;
+    --text-subtle: var(--gb-muted) !important;
+    --text-muted: var(--gb-muted) !important;
+    --channels-default: var(--gb-muted) !important;
+    --text-link: var(--gb-link) !important;
+    --text-brand: var(--gb-accent) !important;
+    --header-primary: var(--gb-fg) !important;
+    --header-secondary: var(--gb-muted) !important;
+    --interactive-text-default: var(--gb-muted) !important;
+    --interactive-text-hover: var(--gb-fg) !important;
+    --interactive-text-active: var(--gb-fg) !important;
+    --interactive-icon-default: var(--gb-muted) !important;
+    --interactive-icon-hover: var(--gb-fg) !important;
+    --interactive-icon-active: var(--gb-accent) !important;
+    --icon-default: var(--gb-muted) !important;
+    --icon-subtle: var(--gb-muted) !important;
+    --icon-muted: color-mix(in srgb, var(--gb-fg) 50%, var(--gb-bg)) !important;
+    --icon-strong: var(--gb-fg) !important;
+    --control-icon-only-icon-default: var(--gb-muted) !important;
+    --control-icon-only-icon-hover: var(--gb-fg) !important;
+    --control-icon-only-icon-active: var(--gb-accent) !important;
+
+    /* Borders and states */
+    --border-subtle: var(--gb-line) !important;
+    --border-normal: var(--gb-line) !important;
+    --border-strong: var(--gb-line) !important;
+    --background-mod-subtle: var(--gb-hover) !important;
+    --background-mod-normal: var(--gb-hover) !important;
+    --background-mod-strong: var(--gb-active) !important;
+    --interactive-background-hover: var(--gb-hover) !important;
+    --interactive-background-selected: var(--gb-active) !important;
+    --interactive-background-active: var(--gb-active) !important;
+    --message-background-hover: var(--gb-hover) !important;
+
+    /* Accent and buttons */
+    --brand-500: var(--gb-accent) !important;
+    --brand-360: var(--gb-accent) !important;
+    --blurple-50: var(--gb-accent) !important;
+    --background-brand: var(--gb-accent) !important;
+    --control-primary-background-default: var(--gb-accent) !important;
+    --control-primary-background-hover: color-mix(in srgb, var(--gb-accent) 85%, var(--gb-fg)) !important;
+    --control-primary-text-default: var(--gb-on-btn) !important;
+    --control-connect-background-default: var(--gb-link) !important;
+    --control-connect-background-hover: color-mix(in srgb, var(--gb-link) 85%, var(--gb-fg)) !important;
+    --control-connect-text-default: var(--gb-on-btn) !important;
+    --control-secondary-background-default: var(--gb-bg2) !important;
+    --control-secondary-text-default: var(--gb-fg) !important;
+    --button-positive-background: var(--gb-link) !important;
+    --green-430: var(--gb-link) !important;
+    --green-500: var(--gb-link) !important;
+
+    /* Mentions and status */
+    --mention-background: var(--gb-active) !important;
+    --mention-foreground: var(--gb-accent) !important;
+    --message-mentioned-background-default: color-mix(in srgb, var(--gb-accent) 10%, transparent) !important;
+    --badge-notification-background: var(--gb-accent) !important;
+    --status-positive: var(--gb-second) !important;
+    --status-danger: var(--gb-accent) !important;
+    --status-warning: color-mix(in srgb, var(--gb-accent) 50%, var(--gb-second)) !important;
+
+    /* Controls over images */
+    --control-overlay-secondary-background-default: color-mix(in srgb, var(--gb-on-media-bg) 70%, transparent) !important;
+    --control-overlay-secondary-background-hover: color-mix(in srgb, var(--gb-on-media-bg) 85%, transparent) !important;
+    --control-overlay-secondary-background-active: var(--gb-on-media-bg) !important;
+    --control-overlay-secondary-text-default: var(--gb-on-media) !important;
+    --control-overlay-secondary-text-hover: var(--gb-on-media) !important;
+    --control-overlay-secondary-text-active: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-default: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-hover: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-active: var(--gb-on-media) !important;
+    --text-overlay-light: var(--gb-on-media) !important;
+
+    /* Scrollbars */
+    --scrollbar-thin-thumb: var(--gb-line) !important;
+    --scrollbar-auto-thumb: var(--gb-line) !important;
+    --scrollbar-auto-track: transparent !important;
+}

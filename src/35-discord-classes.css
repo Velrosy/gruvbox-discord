@@ -1,0 +1,9 @@
+/* Rules that use Discord's generated class names.
+   They may stop applying after a Discord update; the colours do not depend on them. */
+
+/* Chat box */
+.channelTextArea_z_gUBg {
+    background: var(--gb-surface) !important;
+    border: 1px solid var(--gb-line) !important;
+}
+.channelTextArea_z_gUBg .themedBackground_2x8-Qn { background: transparent !important; }

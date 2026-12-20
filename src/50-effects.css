@@ -1,0 +1,54 @@
+/* Splash. Each mode has its own animation name so switching replays it. */
+#app-mount::before,
+#app-mount::after {
+    content: "";
+    position: fixed;
+    z-index: 10000;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+}
+#app-mount::before { inset: 0; background: var(--gb-bg); }
+#app-mount::after {
+    width: 120px;
+    height: 120px;
+    top: calc(50% - 60px);
+    left: calc(50% - 60px);
+    background: var(--gb-accent);
+    -webkit-mask: var(--gb-icon) center / contain no-repeat;
+    mask: var(--gb-icon) center / contain no-repeat;
+}
+.theme-dark #app-mount::before, .theme-darker #app-mount::before, .theme-midnight #app-mount::before { animation: gb-veil-dark calc(var(--gb-splash) * 0.9s) ease; }
+.theme-dark #app-mount::after, .theme-darker #app-mount::after, .theme-midnight #app-mount::after { animation: gb-moon-dark calc(var(--gb-splash) * 0.9s) ease; }
+.theme-light #app-mount::before { animation: gb-veil-light calc(var(--gb-splash) * 0.9s) ease; }
+.theme-light #app-mount::after { animation: gb-moon-light calc(var(--gb-splash) * 0.9s) ease; }
+
+@keyframes gb-veil-dark { 0%, 60% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: visible; } }
+@keyframes gb-veil-light { 0%, 60% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: visible; } }
+@keyframes gb-moon-dark { 0% { opacity: 1; visibility: visible; transform: rotate(-90deg) scale(0.7); } 60% { opacity: 1; visibility: visible; transform: none; } 100% { opacity: 0; visibility: visible; transform: scale(1.15); } }
+@keyframes gb-moon-light { 0% { opacity: 1; visibility: visible; transform: rotate(-90deg) scale(0.7); } 60% { opacity: 1; visibility: visible; transform: none; } 100% { opacity: 0; visibility: visible; transform: scale(1.15); } }
+
+/* List hover (adapted from midnight by refact0r, MIT). Uses generated class names. */
+.link_TNyK-N, .container_J1Adu_, .channel_zln_tS, .item_6zZYhF { transition: transform calc(var(--gb-motion) * 0.2s) ease; }
+.wrapper_TNyK-N:hover .link_TNyK-N, .item_6zZYhF:hover { transform: translateX(calc(var(--gb-motion) * 6px)); }
+.container_J1Adu_:hover, .channel_zln_tS:hover { transform: translateX(calc(var(--gb-motion) * 8px)); }
+
+/* Home icon hover */
+[data-list-item-id="guildsnav___home"] > div::after { transition: transform calc(var(--gb-motion) * 0.4s) ease; }
+[data-list-item-id="guildsnav___home"]:hover > div::after { transform: rotate(calc(var(--gb-motion) * -360deg)) scale(calc(1 - var(--gb-motion) * 0.15)); }
+
+@media (prefers-reduced-motion: reduce) {
+    #app-mount::before, #app-mount::after { display: none; }
+    .link_TNyK-N, .container_J1Adu_, .channel_zln_tS, .item_6zZYhF,
+    [data-list-item-id="guildsnav___home"] > div::after { transition: none !important; transform: none !important; }
+}
+
+/* Reading layer */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    background: color-mix(in srgb, var(--gb-accent) calc(var(--gb-comfort) * 5%), transparent);
+}

@@ -1,0 +1,259 @@
+/**
+ * @name Gruvbox
+ * @author Havix Studio ~ Velrosy
+ * @authorLink https://velrosy.xyz/
+ * @description A light and fast Gruvbox theme for Discord, dark and light.
+ * @version 1.0.0
+ * @source https://github.com/velrosy/gruvbox-discord
+ */
+
+/* Palette. Only this file defines colours; everything else derives from it. */
+.theme-dark, .theme-darker, .theme-midnight {
+    --gb-bg: #1d2021;
+    --gb-bg2: #282828;
+    --gb-surface: #32302f;
+    --gb-fg: #ebdbb2;
+    --gb-accent: #fe8019;
+    --gb-second: #b8bb26;
+    --gb-link: var(--gb-second);
+    --gb-muted: color-mix(in srgb, var(--gb-fg) 68%, var(--gb-bg));
+    --gb-on-btn: var(--gb-bg);
+    --gb-on-media: var(--gb-fg);
+    --gb-on-media-bg: var(--gb-bg);
+}
+.theme-light {
+    --gb-bg: #f2e5bc;
+    --gb-bg2: #ebdbb2;
+    --gb-surface: #fbf1c7;
+    --gb-fg: #3c3836;
+    --gb-accent: #af3a03;
+    --gb-second: #79740e;
+    --gb-link: color-mix(in srgb, var(--gb-second) 70%, var(--gb-fg));
+    --gb-muted: color-mix(in srgb, var(--gb-fg) 80%, var(--gb-bg));
+    --gb-on-btn: var(--gb-surface);
+    --gb-on-media: var(--gb-surface);
+    --gb-on-media-bg: var(--gb-fg);
+}
+
+/* Shades derived from the palette */
+.theme-dark, .theme-darker, .theme-midnight, .theme-light {
+    --gb-line: color-mix(in srgb, var(--gb-second) 35%, var(--gb-bg));
+    --gb-hover: color-mix(in srgb, var(--gb-fg) 8%, transparent);
+    --gb-active: color-mix(in srgb, var(--gb-accent) 18%, transparent);
+}
+
+/* Discord variables. Stable across Discord updates. */
+.theme-dark:not(.custom-user-profile-theme),
+.theme-darker:not(.custom-user-profile-theme),
+.theme-midnight:not(.custom-user-profile-theme),
+.theme-light:not(.custom-user-profile-theme) {
+    /* Surfaces */
+    --background-base-lowest: var(--gb-bg2) !important;
+    --background-base-lower: var(--gb-bg) !important;
+    --background-base-low: var(--gb-bg) !important;
+    --background-surface-high: var(--gb-surface) !important;
+    --background-surface-higher: var(--gb-surface) !important;
+    --background-surface-highest: var(--gb-surface) !important;
+    --background-floating: var(--gb-surface) !important;
+    --bg-floating: var(--gb-surface) !important;
+    --bg-surface-overlay: var(--gb-surface) !important;
+    --bg-surface-raised: var(--gb-surface) !important;
+    --bg-overlay-1: var(--gb-bg2) !important;
+    --bg-overlay-2: var(--gb-surface) !important;
+    --bg-overlay-3: var(--gb-surface) !important;
+    --bg-overlay-4: var(--gb-surface) !important;
+    --bg-overlay-5: var(--gb-surface) !important;
+    --bg-overlay-6: var(--gb-surface) !important;
+    --app-frame-background: var(--gb-bg2) !important;
+    --modal-background: var(--gb-surface) !important;
+    --card-background-default: var(--gb-surface) !important;
+    --chat-background-default: var(--gb-surface) !important;
+    --chat-input-background-default: var(--gb-surface) !important;
+    --background-code: var(--gb-bg2) !important;
+    --input-background-default: var(--gb-bg2) !important;
+    --channeltextarea-background: var(--gb-bg2) !important;
+
+    /* Text and icons */
+    --text-default: var(--gb-fg) !important;
+    --text-strong: var(--gb-fg) !important;
+    --text-subtle: var(--gb-muted) !important;
+    --text-muted: var(--gb-muted) !important;
+    --channels-default: var(--gb-muted) !important;
+    --text-link: var(--gb-link) !important;
+    --text-brand: var(--gb-accent) !important;
+    --header-primary: var(--gb-fg) !important;
+    --header-secondary: var(--gb-muted) !important;
+    --interactive-text-default: var(--gb-muted) !important;
+    --interactive-text-hover: var(--gb-fg) !important;
+    --interactive-text-active: var(--gb-fg) !important;
+    --interactive-icon-default: var(--gb-muted) !important;
+    --interactive-icon-hover: var(--gb-fg) !important;
+    --interactive-icon-active: var(--gb-accent) !important;
+    --icon-default: var(--gb-muted) !important;
+    --icon-subtle: var(--gb-muted) !important;
+    --icon-muted: color-mix(in srgb, var(--gb-fg) 50%, var(--gb-bg)) !important;
+    --icon-strong: var(--gb-fg) !important;
+    --control-icon-only-icon-default: var(--gb-muted) !important;
+    --control-icon-only-icon-hover: var(--gb-fg) !important;
+    --control-icon-only-icon-active: var(--gb-accent) !important;
+
+    /* Borders and states */
+    --border-subtle: var(--gb-line) !important;
+    --border-normal: var(--gb-line) !important;
+    --border-strong: var(--gb-line) !important;
+    --background-mod-subtle: var(--gb-hover) !important;
+    --background-mod-normal: var(--gb-hover) !important;
+    --background-mod-strong: var(--gb-active) !important;
+    --interactive-background-hover: var(--gb-hover) !important;
+    --interactive-background-selected: var(--gb-active) !important;
+    --interactive-background-active: var(--gb-active) !important;
+    --message-background-hover: var(--gb-hover) !important;
+
+    /* Accent and buttons */
+    --brand-500: var(--gb-accent) !important;
+    --brand-360: var(--gb-accent) !important;
+    --blurple-50: var(--gb-accent) !important;
+    --background-brand: var(--gb-accent) !important;
+    --control-primary-background-default: var(--gb-accent) !important;
+    --control-primary-background-hover: color-mix(in srgb, var(--gb-accent) 85%, var(--gb-fg)) !important;
+    --control-primary-text-default: var(--gb-on-btn) !important;
+    --control-connect-background-default: var(--gb-link) !important;
+    --control-connect-background-hover: color-mix(in srgb, var(--gb-link) 85%, var(--gb-fg)) !important;
+    --control-connect-text-default: var(--gb-on-btn) !important;
+    --control-secondary-background-default: var(--gb-bg2) !important;
+    --control-secondary-text-default: var(--gb-fg) !important;
+    --button-positive-background: var(--gb-link) !important;
+    --green-430: var(--gb-link) !important;
+    --green-500: var(--gb-link) !important;
+
+    /* Mentions and status */
+    --mention-background: var(--gb-active) !important;
+    --mention-foreground: var(--gb-accent) !important;
+    --message-mentioned-background-default: color-mix(in srgb, var(--gb-accent) 10%, transparent) !important;
+    --badge-notification-background: var(--gb-accent) !important;
+    --status-positive: var(--gb-second) !important;
+    --status-danger: var(--gb-accent) !important;
+    --status-warning: color-mix(in srgb, var(--gb-accent) 50%, var(--gb-second)) !important;
+
+    /* Controls over images */
+    --control-overlay-secondary-background-default: color-mix(in srgb, var(--gb-on-media-bg) 70%, transparent) !important;
+    --control-overlay-secondary-background-hover: color-mix(in srgb, var(--gb-on-media-bg) 85%, transparent) !important;
+    --control-overlay-secondary-background-active: var(--gb-on-media-bg) !important;
+    --control-overlay-secondary-text-default: var(--gb-on-media) !important;
+    --control-overlay-secondary-text-hover: var(--gb-on-media) !important;
+    --control-overlay-secondary-text-active: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-default: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-hover: var(--gb-on-media) !important;
+    --control-overlay-secondary-icon-active: var(--gb-on-media) !important;
+    --text-overlay-light: var(--gb-on-media) !important;
+
+    /* Scrollbars */
+    --scrollbar-thin-thumb: var(--gb-line) !important;
+    --scrollbar-auto-thumb: var(--gb-line) !important;
+    --scrollbar-auto-track: transparent !important;
+}
+
+/* Rules that do not depend on Discord's generated class names */
+
+/* Home button icon */
+[data-list-item-id="guildsnav___home"] > div { position: relative; }
+[data-list-item-id="guildsnav___home"] svg { visibility: hidden; }
+[data-list-item-id="guildsnav___home"] > div::after {
+    content: "";
+    position: absolute;
+    inset: 7%;
+    background: currentColor;
+    -webkit-mask: var(--gb-icon) center / contain no-repeat;
+    mask: var(--gb-icon) center / contain no-repeat;
+}
+
+/* Ignore the client theme gradient */
+.custom-theme-background {
+    --custom-theme-background: none !important;
+    --custom-theme-base-color: var(--gb-bg) !important;
+    --custom-theme-base-color-amount: 100% !important;
+    --custom-theme-text-color-amount: 0% !important;
+}
+.custom-theme-background body,
+.custom-theme-background #app-mount {
+    background-image: none !important;
+    background-color: var(--gb-bg2) !important;
+}
+
+[role="separator"] { border-color: var(--gb-line) !important; }
+
+/* Rules that use Discord's generated class names.
+   They may stop applying after a Discord update; the colours do not depend on them. */
+
+/* Chat box */
+.channelTextArea_z_gUBg {
+    background: var(--gb-surface) !important;
+    border: 1px solid var(--gb-line) !important;
+}
+.channelTextArea_z_gUBg .themedBackground_2x8-Qn { background: transparent !important; }
+
+/* Options. 1 = on, 0 = off. Override them in QuickCSS, for example:
+   :root { --gb-splash: 0; } */
+:root {
+    --gb-splash: 1;  /* splash on start and when the appearance changes */
+    --gb-comfort: 1; /* warm reading layer, from 0 (off) to 1 */
+    --gb-motion: 1;  /* hover movement on lists and the home icon */
+}
+
+/* Splash. Each mode has its own animation name so switching replays it. */
+#app-mount::before,
+#app-mount::after {
+    content: "";
+    position: fixed;
+    z-index: 10000;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+}
+#app-mount::before { inset: 0; background: var(--gb-bg); }
+#app-mount::after {
+    width: 120px;
+    height: 120px;
+    top: calc(50% - 60px);
+    left: calc(50% - 60px);
+    background: var(--gb-accent);
+    -webkit-mask: var(--gb-icon) center / contain no-repeat;
+    mask: var(--gb-icon) center / contain no-repeat;
+}
+.theme-dark #app-mount::before, .theme-darker #app-mount::before, .theme-midnight #app-mount::before { animation: gb-veil-dark calc(var(--gb-splash) * 0.9s) ease; }
+.theme-dark #app-mount::after, .theme-darker #app-mount::after, .theme-midnight #app-mount::after { animation: gb-moon-dark calc(var(--gb-splash) * 0.9s) ease; }
+.theme-light #app-mount::before { animation: gb-veil-light calc(var(--gb-splash) * 0.9s) ease; }
+.theme-light #app-mount::after { animation: gb-moon-light calc(var(--gb-splash) * 0.9s) ease; }
+
+@keyframes gb-veil-dark { 0%, 60% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: visible; } }
+@keyframes gb-veil-light { 0%, 60% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: visible; } }
+@keyframes gb-moon-dark { 0% { opacity: 1; visibility: visible; transform: rotate(-90deg) scale(0.7); } 60% { opacity: 1; visibility: visible; transform: none; } 100% { opacity: 0; visibility: visible; transform: scale(1.15); } }
+@keyframes gb-moon-light { 0% { opacity: 1; visibility: visible; transform: rotate(-90deg) scale(0.7); } 60% { opacity: 1; visibility: visible; transform: none; } 100% { opacity: 0; visibility: visible; transform: scale(1.15); } }
+
+/* List hover (adapted from midnight by refact0r, MIT). Uses generated class names. */
+.link_TNyK-N, .container_J1Adu_, .channel_zln_tS, .item_6zZYhF { transition: transform calc(var(--gb-motion) * 0.2s) ease; }
+.wrapper_TNyK-N:hover .link_TNyK-N, .item_6zZYhF:hover { transform: translateX(calc(var(--gb-motion) * 6px)); }
+.container_J1Adu_:hover, .channel_zln_tS:hover { transform: translateX(calc(var(--gb-motion) * 8px)); }
+
+/* Home icon hover */
+[data-list-item-id="guildsnav___home"] > div::after { transition: transform calc(var(--gb-motion) * 0.4s) ease; }
+[data-list-item-id="guildsnav___home"]:hover > div::after { transform: rotate(calc(var(--gb-motion) * -360deg)) scale(calc(1 - var(--gb-motion) * 0.15)); }
+
+@media (prefers-reduced-motion: reduce) {
+    #app-mount::before, #app-mount::after { display: none; }
+    .link_TNyK-N, .container_J1Adu_, .channel_zln_tS, .item_6zZYhF,
+    [data-list-item-id="guildsnav___home"] > div::after { transition: none !important; transform: none !important; }
+}
+
+/* Reading layer */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    background: color-mix(in srgb, var(--gb-accent) calc(var(--gb-comfort) * 5%), transparent);
+}
+
+/* Home icon */
+:root { --gb-icon: url("data:image/png;base64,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"); }

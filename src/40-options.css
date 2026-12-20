@@ -1,0 +1,7 @@
+/* Options. 1 = on, 0 = off. Override them in QuickCSS, for example:
+   :root { --gb-splash: 0; } */
+:root {
+    --gb-splash: 1;  /* splash on start and when the appearance changes */
+    --gb-comfort: 1; /* warm reading layer, from 0 (off) to 1 */
+    --gb-motion: 1;  /* hover movement on lists and the home icon */
+}
